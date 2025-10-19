@@ -1,0 +1,15 @@
+Django>=4.2,<6
+# API REST para organizar endpoints
+djangorestframework>=3.15.0,<4
+# Cliente oficial de Supabase (Python)
+supabase>=2.0.0
+# Conector PostgreSQL para Django
+psycopg2-binary>=2.9.9
+# Cargar variables de entorno desde .env
+python-dotenv>=1.0.1
+# Procesamiento de imágenes para reconocimiento facial
+opencv-python>=4.9.0
+numpy>=1.26.0
+Pillow>=10.0.0
+# HTTP utils
+requests>=2.31.0

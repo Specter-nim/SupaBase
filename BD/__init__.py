@@ -1,0 +1,1 @@
+# Paquete central de base de datos (Supabase)

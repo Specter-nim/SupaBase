@@ -1,0 +1,90 @@
+# ===============================
+# .gitignore para proyecto Django + Supabase
+# ===============================
+
+# --- Python ---
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Extensiones compiladas
+*.so
+
+# Distribución / empaquetado
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+*.egg-info/
+.installed.cfg
+*.egg
+pip-wheel-metadata/
+
+# Entornos virtuales
+.venv/
+venv/
+env/
+ENV/
+.virtualenv/
+pythonenv/
+
+# Herramientas/analizadores
+.tox/
+.nox/
+.coverage
+.coverage.*
+.pytest_cache/
+.mypy_cache/
+.pylint.d/
+.pyre/
+
+# Logs y reportes
+*.log
+nosetests.xml
+coverage.xml
+htmlcov/
+
+# --- Django/DRF ---
+# Base de datos local (no versionar)
+db.sqlite3
+*.sqlite3
+# Ajustes locales
+local_settings.py
+# Archivos estáticos generados
+staticfiles/
+# Subidas de usuario
+media/
+# Ignorar archivo de entorno específico de BD
+BD/.env
+bd/.env
+.env
+.env.*
+!.env.example
+
+# --- IDEs y editores ---
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# --- SO (Windows/Mac) ---
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+.DS_Store
+
+# --- Node (si existiera) ---
+node_modules/
+
+# --- Otros temporales ---
+*.bak
+*.tmp
+*.orig
